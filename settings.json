@@ -1,0 +1,10 @@
+{
+  "hotkey": "Alt+Space",
+  "idle_timeout_sec": 30,
+  "auto_close_sec": 5,
+  "magnetic_snap": true,
+  "scale_percent": 100,
+  "captures_dir": "",
+  "record_quality": "high",
+  "record_cursor": true
+}
