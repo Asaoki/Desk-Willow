@@ -2,7 +2,10 @@
 
 ** Радиальное оверлей меню и десктопный компаньон для Windows **
 
-![Willow](https://github.com/Asaoki/Desk-Willow/blob/5936e22b287ed793fd6f9f7f07810442f5c545fd/willow/ovwillow.gif)
+<p align="center">
+  <img src="https://github.com/Asaoki/Desk-Willow/blob/5936e22b287ed793fd6f9f7f07810442f5c545fd/willow/ovwillow.gif?raw=true" alt="Willow">
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3.11+-14070D?style=flat-square&logo=python&logoColor=FF2E63)
 ![PyQt6](https://img.shields.io/badge/PyQt6-Desktop_UI-14070D?style=flat-square&logo=qt&logoColor=FF2E63)
 ![Platform](https://img.shields.io/badge/Platform-Windows_10%2F11-14070D?style=flat-square&logo=windows&logoColor=FF2E63)
@@ -16,7 +19,9 @@ Desk Willow создает плавающую кнопку поверх всех
 3. Окно взаимодействия с экраном, позволяющее определить цвет выбранного пикселя, скопировать текст, сделать скриншот и записать MP4/GIF в выбранной области.
 4. Десктоп-компаньон Фея Миреска. Умеет сидеть на окнах и разговаривать. За проживание не платит.
 
-![Media](https://github.com/Asaoki/Desk-Willow/blob/5936e22b287ed793fd6f9f7f07810442f5c545fd/willow/ovmedia.gif)
+<p align="center">
+  <img src="https://github.com/Asaoki/Desk-Willow/blob/5936e22b287ed793fd6f9f7f07810442f5c545fd/willow/ovmedia.gif?raw=true" alt="Media">
+</p>
 
 ## Требования и установка
 
