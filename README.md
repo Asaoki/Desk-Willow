@@ -1,6 +1,6 @@
 # Desk Willow
 
-** Радиальное оверлей меню и десктопный компаньон для Windows **
+**Радиальное оверлей меню и десктопный компаньон для Windows**
 
 <p align="center">
   <img src="https://github.com/Asaoki/Desk-Willow/blob/5936e22b287ed793fd6f9f7f07810442f5c545fd/willow/ovwillow.gif?raw=true" alt="Willow">
