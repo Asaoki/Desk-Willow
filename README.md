@@ -27,7 +27,7 @@ Desk Willow создает плавающую кнопку поверх всех
 
 ## Требования и установка
 
-Windows 10, Python 3.11+
+Windows 10, Python 3.10+
 
 Установка зависимостей:
 ``pip install -r requirements.txt``
